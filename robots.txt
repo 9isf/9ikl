@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://9ikl.pages.dev/sitemap.xml
