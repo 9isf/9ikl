@@ -108,7 +108,7 @@ p { margin: 0; }
 .hero { position: relative; min-height: clamp(560px, 68vh, 720px); display: flex; flex-direction: column; justify-content: center; background: var(--forest-deep); overflow: hidden; }
 .hero::before {
   content: ""; position: absolute; inset: 0;
-  background-image: var(--hero); background-size: cover; background-position: 50% 86%;
+  background-image: var(--hero); background-size: cover; background-position: 80% 50%;
   transform: scale(1.01);
   animation: heroSettle 2.2s cubic-bezier(.22, .7, .25, 1) both;
 }
