@@ -434,8 +434,8 @@ a.contact-card:hover, button.contact-card:hover { border-color: var(--gold); box
 .contact-static { background: var(--cream); }
 .map-btn { margin-top: 18px; }
 .contact-media { position: relative; }
-.contact-media > img { width: 100%; aspect-ratio: 4 / 4.6; object-fit: cover; }
-.contact-hours { position: relative; margin: -42px 22px 0; background: var(--paper); border: 1px solid var(--line); padding: 18px 20px; display: flex; gap: 12px; align-items: flex-start; box-shadow: var(--shadow); }
+.contact-media > img { width: 100%; height: auto; aspect-ratio: auto; object-fit: contain; box-shadow: 0 20px 48px rgba(20, 40, 26, .12); }
+.contact-hours { position: relative; margin: 14px 22px 0; background: var(--paper); border: 1px solid var(--line); padding: 18px 20px; display: flex; gap: 12px; align-items: flex-start; box-shadow: var(--shadow); }
 .contact-hours > span { width: 36px; height: 36px; display: grid; place-items: center; background: var(--forest); color: #f0dcb6; flex: none; }
 .contact-hours .icon { width: 18px; height: 18px; }
 .contact-hours strong { font-family: var(--serif); font-size: 15px; color: var(--forest); }
