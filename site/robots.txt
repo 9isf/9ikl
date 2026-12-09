@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://9isf.github.io/9ikl/sitemap.xml
