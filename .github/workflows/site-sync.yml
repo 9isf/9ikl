@@ -1,0 +1,39 @@
+name: site-sync
+
+on:
+  push:
+    paths:
+      - .deploy/manifest.json
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: site-sync
+  cancel-in-progress: true
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download and extract site bundle
+        run: |
+          set -euo pipefail
+          URL=$(python3 -c "import json;print(json.load(open('.deploy/manifest.json'))['url'])")
+          curl -L --fail --retry 3 --retry-delay 2 -A 'Mozilla/5.0' "$URL" -o /tmp/site.zip
+          ls -lh /tmp/site.zip
+          unzip -o -q /tmp/site.zip -d site
+      - name: Commit changes
+        run: |
+          set -euo pipefail
+          git config user.name 'kangletianyuan-bot'
+          git config user.email 'bot@users.noreply.github.com'
+          git add -A site
+          if git diff --cached --quiet; then
+            echo 'no changes'
+          else
+            git commit -m "chore(site): sync build $GITHUB_SHA"
+            git push
+          fi
