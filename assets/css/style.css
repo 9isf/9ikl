@@ -234,6 +234,11 @@ p { margin: 0; }
 .fee-table .fee-more a span { transition: transform .25s; }
 .fee-table .fee-more a:hover { color: var(--green); }
 .fee-table .fee-more a:hover span { transform: translateX(3px); }
+.fee-tag { font-size: 11px; color: #b07a3c; margin-left: 7px; letter-spacing: .02em; }
+.price-cell .pw { display: block; font-size: 12px; font-style: normal; color: #a9a191; text-decoration: line-through; margin-bottom: 1px; }
+.price-cell .pnow { font-size: 22px; color: var(--gold); font-weight: 500; }
+.price-cell .punit { font-size: 11.5px; color: var(--muted); margin-left: 3px; }
+.price-cell .psub { display: block; font-size: 10.5px; color: #b07a3c; font-style: normal; margin-top: 1px; }
 
 /* ---------- visit ---------- */
 .visit-section { position: relative; background: var(--forest); color: #fff; overflow: hidden; }
@@ -593,6 +598,10 @@ a.contact-card:hover, button.contact-card:hover { border-color: var(--gold); box
   .price-table th { padding: 10px 4px; letter-spacing: .06em; }
   .price-table td { padding: 13px 4px; font-size: 13.5px; }
   .price-cell { font-size: 17px !important; }
+  .price-cell .pw { font-size: 10.5px; }
+  .price-cell .pnow { font-size: 18px; }
+  .price-cell .punit { font-size: 10px; margin-left: 2px; }
+  .price-cell .psub { font-size: 9.5px; }
   .contact-card strong { font-size: 21px; }
   .footer-grid { grid-template-columns: 1fr; }
   .footer-brand { grid-column: auto; }
