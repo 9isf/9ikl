@@ -372,6 +372,7 @@ p { margin: 0; }
 .post-body p:first-child { font-size: 17px; color: #2c332a; }
 .post-share { display: flex; align-items: center; gap: 10px; margin: 38px 0; padding: 16px 20px; background: var(--cream); color: var(--muted); font-size: 13px; }
 .post-share .icon { width: 18px; height: 18px; color: var(--green); }
+.tel-link, .post-share a { color: var(--green); font-weight: 600; text-decoration: none; border-bottom: 1px solid rgba(47, 93, 63, .3); }
 .post-nav { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; border-top: 1px solid var(--line); padding-top: 26px; }
 .post-nav a { display: flex; flex-direction: column; gap: 4px; }
 .post-nav a.next { text-align: right; }
