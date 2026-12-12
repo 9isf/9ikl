@@ -9,3 +9,4 @@ Allow: /
 User-agent: YisouSpider
 Allow: /
 Sitemap: https://9ikl.cn/sitemap.xml
+Sitemap: https://www.9ikl.cn/sitemap-www.xml
